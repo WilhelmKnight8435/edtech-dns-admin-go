@@ -1,0 +1,19 @@
+# edtech-dns-admin-go
+
+> A single-binary Go admin UI for publishing course deadlines as DNS records.
+
+## What this repository proves
+
+User outcome: A focused single-binary example of a course deadline admin workflow and its request boundary.
+Use case: course deadline DNS admin
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.dns.record.upsert`
+
+Infrai capabilities used: dns.domain.get, dns.domain.add, dns.record.upsert, dns.record.list
+Runnable entry points: see README.md
+Verification sources: `dns_admin_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
